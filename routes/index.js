@@ -28,3 +28,4 @@ router.get('/businesses', (req, res) => res.json(businesses));
 router.get('/announcements', (req, res) => res.json(announcements));
 router.get('/safety', (req, res) => res.json(safety));
 router.get('/contact', (req, res) => res.json({ project: "Matopeni Hub - Group 5", phone: "0700-000-000", email: "matopenihub@gmail.com" }));
+module.exports = router;
